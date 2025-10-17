@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.FrmLogin.resources
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.FrmStudent.resources
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.Properties.Resources.resources
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\bin\Debug\EnrollmentSystemDemo.exe.config
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\bin\Debug\EnrollmentSystemDemo.exe
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\bin\Debug\EnrollmentSystemDemo.pdb
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\bin\Debug\System.Data.SQLite.dll
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\bin\Debug\System.Data.SQLite.xml
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.csproj.CopyComplete
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.exe
+C:\Users\Admin\source\repos\EnrollmentSystemDemo\EnrollmentSystemDemo\obj\Debug\EnrollmentSystemDemo.pdb
